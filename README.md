@@ -94,16 +94,6 @@ Standard Laravel structure with form request validation. JWT middleware protects
 
 All task endpoints require JWT token in `Authorization: Bearer {token}` header.
 
-## What I'd Improve
-
-Given more time, I'd add:
-
-- Better error handling and user feedback
-- Unit tests for stores and API endpoints
-- Token refresh mechanism
-- Optimistic UI updates
-- More comprehensive TypeScript types
-
 ## Notes
 
 - Uses MySQL by default (update `.env` for SQLite if preferred)
