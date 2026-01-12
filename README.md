@@ -7,7 +7,7 @@ A simple full-stack task management app built with Nuxt 3 and Laravel. This was 
 - **Full Name**: Muhammad Umair
 - **Phone / WhatsApp**: 03212217373
 - **Backend**: Laravel 10
-- **GitHub Repository**: [Your Repository URL]
+- **GitHub Repository**: https://github.com/UmairgitHubs/MiniTaskManagementModule
 - **Time Consumed**: ~1 hour 40 minutes
 
 ## Tech Stack
